@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Image Gallery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap"
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <nav>
+
+        <div class="logo">
+            CODE<span>ALP</span>HA
+        </div>
+
+        <button class="theme-btn" id="themeBtn">
+            ☼
+        </button>
+
+    </nav>
+
+
+    <!-- ========================= HERO ========================== -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                <span class="dot"></span>
+                DIGITAL GALLERY
+            </div>
+
+            <h1>
+                Moments<br>
+                <em>in motion.</em>
+            </h1>
+
+            <p class="hero-description">
+                A curated collection of landscapes, architecture,
+                travel and quiet moments captured from around the world.
+                Scroll slowly. Stay curious.
+            </p>
+
+            <div class="scroll-text">
+                <span class="scroll-line"></span>
+                Explore the collection
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= STATS ========================== -->
+
+    <section class="stats">
+
+        <div class="stat">
+            <strong>18</strong>
+            <span>Photographs</span>
+        </div>
+
+        <div class="stat">
+            <strong>04</strong>
+            <span>Collections</span>
+        </div>
+
+        <div class="stat">
+            <strong>∞</strong>
+            <span>Stories</span>
+        </div>
+
+    </section>
+
+
+    <!-- ========================= GALLERY ========================== -->
+
+    <section class="gallery-section">
+
+        <div class="section-heading">
+
+            <div>
+                <h2>Selected Works</h2>
+            </div>
+
+            <p>Click any image to explore</p>
+
+        </div>
+
+
+        
+
+        <div class="filters">
+
+            <button class="filter active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter" data-filter="nature">
+                Nature
+            </button>
+
+            <button class="filter" data-filter="travel">
+                Travel
+            </button>
+
+            <button class="filter" data-filter="city">
+                Architecture
+            </button>
+
+            <button class="filter" data-filter="minimal">
+                Minimal
+            </button>
+
+        </div>
+
+
+       
+
+        <div class="gallery" id="gallery">
+
+
+            
+
+            <article class="gallery-card"
+                     data-category="nature"
+                     data-title="Into the Wild">
+
+                <img
+                    src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=90"
+                    alt="Into the Wild"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Nature</div>
+                    <h3>Into the Wild</h3>
+                </div>
+
+            </article>
+
+
+
+            <article class="gallery-card"
+                     data-category="city"
+                     data-title="Concrete Stories">
+
+                <img
+                    src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1000&q=90"
+                    alt="Concrete Stories"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Architecture</div>
+                    <h3>Concrete Stories</h3>
+                </div>
+
+            </article>
+
+
+           
+
+            <article class="gallery-card"
+                     data-category="travel"
+                     data-title="Blue Horizon">
+
+                <img
+                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=90"
+                    alt="Blue Horizon"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Travel</div>
+                    <h3>Blue Horizon</h3>
+                </div>
+
+            </article>
+
+
+            <article class="gallery-card"
+                     data-category="nature"
+                     data-title="Forest Silence">
+
+                <img
+                    src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=90"
+                    alt="Forest Silence"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Nature</div>
+                    <h3>Forest Silence</h3>
+                </div>
+
+            </article>
+
+
+            
+
+            <article class="gallery-card"
+                     data-category="city"
+                     data-title="Night Geometry">
+
+                <img
+                    src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=90"
+                    alt="Night Geometry"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Architecture</div>
+                    <h3>Night Geometry</h3>
+                </div>
+
+            </article>
+
+
+          
+
+            <article class="gallery-card"
+                     data-category="travel"
+                     data-title="The Long Road">
+
+                <img
+                    src="https://images.unsplash.com/photo-1473445361085-b9a07f55608b?auto=format&fit=crop&w=1000&q=90"
+                    alt="The Long Road"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Travel</div>
+                    <h3>The Long Road</h3>
+                </div>
+
+            </article>
+
+
+            
+
+            <article class="gallery-card"
+                     data-category="minimal"
+                     data-title="Quiet Morning">
+
+                <img
+                    src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1000&q=90"
+                    alt="Quiet Morning"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Minimal</div>
+                    <h3>Quiet Morning</h3>
+                </div>
+
+            </article>
+
+
+
+            <article class="gallery-card"
+                     data-category="nature"
+                     data-title="Golden Valley">
+
+                <img
+                    src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=90"
+                    alt="Golden Valley"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Nature</div>
+                    <h3>Golden Valley</h3>
+                </div>
+
+            </article>
+
+
+            
+
+            <article class="gallery-card"
+                     data-category="travel"
+                     data-title="Island Escape">
+
+                <img
+                    src="https://images.unsplash.com/photo-1540202404-a2f29016b523?auto=format&fit=crop&w=1000&q=90"
+                    alt="Island Escape"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Travel</div>
+                    <h3>Island Escape</h3>
+                </div>
+
+            </article>
+
+
+            
+
+            <article class="gallery-card"
+                     data-category="city"
+                     data-title="Urban Lines">
+
+                <img
+                    src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=90"
+                    alt="Urban Lines"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Architecture</div>
+                    <h3>Urban Lines</h3>
+                </div>
+
+            </article>
+
+
+            
+
+            <article class="gallery-card"
+                     data-category="minimal"
+                     data-title="Soft Light">
+
+                <img
+                    src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=90"
+                    alt="Soft Light"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Minimal</div>
+                    <h3>Soft Light</h3>
+                </div>
+
+            </article>
+
+
+            
+
+            <article class="gallery-card"
+                     data-category="nature"
+                     data-title="Wild Earth">
+
+                <img
+                    src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1000&q=90"
+                    alt="Wild Earth"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Nature</div>
+                    <h3>Wild Earth</h3>
+                </div>
+
+            </article>
+
+
+            
+
+            <article class="gallery-card"
+                     data-category="travel"
+                     data-title="Wanderlust">
+
+                <img
+                    src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=90"
+                    alt="Wanderlust"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Travel</div>
+                    <h3>Wanderlust</h3>
+                </div>
+
+            </article>
+
+
+            
+
+            <article class="gallery-card"
+                     data-category="city"
+                     data-title="Future City">
+
+                <img
+                    src="https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=1000&q=90"
+                    alt="Future City"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Architecture</div>
+                    <h3>Future City</h3>
+                </div>
+
+            </article>
+
+
+
+            <article class="gallery-card"
+                     data-category="minimal"
+                     data-title="Stillness">
+
+                <img
+                    src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=90"
+                    alt="Stillness"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Minimal</div>
+                    <h3>Stillness</h3>
+                </div>
+
+            </article>
+
+
+            
+
+            <article class="gallery-card"
+                     data-category="nature"
+                     data-title="Mountain Air">
+
+                <img
+                    src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=1000&q=90"
+                    alt="Mountain Air"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Nature</div>
+                    <h3>Mountain Air</h3>
+                </div>
+
+            </article>
+
+
+           
+            <article class="gallery-card"
+                     data-category="travel"
+                     data-title="Golden Coast">
+
+                <img
+                    src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1000&q=90"
+                    alt="Golden Coast"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Travel</div>
+                    <h3>Golden Coast</h3>
+                </div>
+
+            </article>
+
+
+
+            <article class="gallery-card"
+                     data-category="city"
+                     data-title="After Dark">
+
+                <img
+                    src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1000&q=90"
+                    alt="After Dark"
+                >
+
+                <div class="view-icon">↗</div>
+
+                <div class="card-info">
+                    <div class="category">Architecture</div>
+                    <h3>After Dark</h3>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+  
+
+    <div class="lightbox" id="lightbox">
+
+        <button class="close" id="close">
+            ×
+        </button>
+
+        <button class="nav prev" id="prev">
+            ‹
+        </button>
+
+        <img
+            class="lightbox-image"
+            id="lightboxImage"
+            src=""
+            alt=""
+        >
+
+        <button class="nav next" id="next">
+            ›
+        </button>
+
+        <div class="lightbox-info">
+
+            <h3 id="lightboxTitle">
+                Image
+            </h3>
+
+            <span id="lightboxCounter">
+                01 / 18
+            </span>
+
+        </div>
+
+    </div>
+
+
+    
+
+    <footer>
+
+        <span>
+            © 2026 LUMINA
+        </span>
+
+        <span>
+            Designed & Developed with curiosity.
+        </span>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
